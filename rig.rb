@@ -5,23 +5,23 @@
 class Rig < Formula
   desc "The most beautiful terminal radio CLI"
   homepage "https://github.com/MWhyte/rig"
-  version "0.2.2"
+  version "0.3.0"
   license "AGPL-3.0-only"
 
   depends_on "mpv"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MWhyte/rig/releases/download/v0.2.2/rig_darwin_amd64.tar.gz"
-      sha256 "5012c512ca7324876d9e2403149f77a6e27d4aaa2dd3f943beeeb1c52788200b"
+      url "https://github.com/MWhyte/rig/releases/download/v0.3.0/rig_darwin_amd64.tar.gz"
+      sha256 "e7bd755688b88a55f29fe1ed0bb7342fecf6457f79e8fe18f20e8bfe91eaa370"
 
       define_method(:install) do
         bin.install "rig"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MWhyte/rig/releases/download/v0.2.2/rig_darwin_arm64.tar.gz"
-      sha256 "ec92d9b79524e373fe5a95435efbb02f1f987c5d12915978cdb258124fbd68e2"
+      url "https://github.com/MWhyte/rig/releases/download/v0.3.0/rig_darwin_arm64.tar.gz"
+      sha256 "b96238c5f6be7d193eee61df24150fcd67256f5e57e4e106516fbc7d90bd5ea9"
 
       define_method(:install) do
         bin.install "rig"
@@ -31,15 +31,15 @@ class Rig < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MWhyte/rig/releases/download/v0.2.2/rig_linux_amd64.tar.gz"
-      sha256 "a950536ecff77b680692f6c6feac10d09c6e015ba0ba02393babba8117bcd65f"
+      url "https://github.com/MWhyte/rig/releases/download/v0.3.0/rig_linux_amd64.tar.gz"
+      sha256 "4bf3f3d27a2eff64fa4397aa09a73a1f6fd37decc92cb4bf539a4233c9caeba6"
       define_method(:install) do
         bin.install "rig"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MWhyte/rig/releases/download/v0.2.2/rig_linux_arm64.tar.gz"
-      sha256 "00a33b416ff2e8b53ad7ea5bd706c21fab906e67b720ea451e5b2811d89b410c"
+      url "https://github.com/MWhyte/rig/releases/download/v0.3.0/rig_linux_arm64.tar.gz"
+      sha256 "11221e93b9aa41e753f2f1ce0fe562987536e9e1b83341ebf5d50e405d6bce0d"
       define_method(:install) do
         bin.install "rig"
       end
